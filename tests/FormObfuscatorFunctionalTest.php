@@ -20,7 +20,6 @@ class FormObfuscatorFunctionalTest extends FunctionalTest
     # the host's REAL database, so it only passed on hosts where dev/build had already been run -
     # a fresh host (CI, or a consumer running tests before a build) failed with "Table
     # 'LoginSession' doesn't exist".
-    // protected $usesDatabase = false;
     protected $usesDatabase = true;
 
     protected static $extra_controllers = [

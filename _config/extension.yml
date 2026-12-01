@@ -10,9 +10,3 @@ SilverStripe\Core\Injector\Injector:
     properties:
       Middlewares:
         FormObfuscatorMiddleware: '%$Restruct\FormObfuscator\FormObfuscatorMiddleware'
-# The 2.x registration, kept for reference (the target service no longer exists on framework 5+):
-#SilverStripe\Core\Injector\Injector:
-#  SilverStripe\Control\RequestProcessor:
-#    properties:
-#      filters:
-#        - '%$Restruct\FormObfuscator\RequestProcessor'
